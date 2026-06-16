@@ -1,4 +1,4 @@
-# Help Study Abroad Frontend Technical Assessment
+# Frontend Technical Assessment
 
 ## Project Overview
 
