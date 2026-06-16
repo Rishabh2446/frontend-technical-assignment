@@ -1,36 +1,137 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Help Study Abroad Frontend Technical Assessment
 
-## Getting Started
+## Project Overview
 
-First, run the development server:
+This project is a frontend admin dashboard built using Next.js, Material UI, Zustand, and DummyJSON APIs.
+
+The application includes authentication, protected routes, users management, products management, search, filtering, pagination, and detailed views.
+
+---
+
+## Tech Stack
+
+* Next.js
+* Material UI (MUI)
+* Zustand
+* Axios
+* DummyJSON API
+
+---
+
+## Features
+
+### Authentication
+
+* Login using DummyJSON Auth API
+* Zustand state management
+* Persisted authentication state
+* Protected routes
+
+### Users Module
+
+* Users List
+* Search Users
+* Pagination
+* User Details Page
+* Responsive MUI Table
+
+### Products Module
+
+* Products List
+* Search Products
+* Category Filter
+* Pagination
+* Product Details Page
+* Responsive MUI Cards
+
+---
+
+## Installation
+
+Clone the repository:
+
+```bash
+git clone <repository-url>
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Run the project:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open:
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+```txt
+http://localhost:3000
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+## Demo Credentials
 
-To learn more about Next.js, take a look at the following resources:
+Username: emilys
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Password: emilyspass
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+---
 
-## Deploy on Vercel
+## Zustand State Management
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Zustand was chosen because:
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+* Lightweight and simple
+* Minimal boilerplate
+* Easy async action handling
+* Easier to maintain than Redux for small-to-medium applications
+
+---
+
+## Performance Optimizations
+
+* useMemo for derived values
+* useCallback for event handlers
+* API-side pagination using limit and skip
+* Persisted authentication state using localStorage
+
+---
+
+## API Used
+
+https://dummyjson.com
+
+### Endpoints
+
+Authentication:
+
+* POST /auth/login
+
+Users:
+
+* GET /users
+* GET /users/search
+* GET /users/{id}
+
+Products:
+
+* GET /products
+* GET /products/search
+* GET /products/{id}
+
+---
+
+## Folder Structure
+
+```txt
+src/
+ ├── app/
+ ├── components/
+ ├── services/
+ └── store/
+```
