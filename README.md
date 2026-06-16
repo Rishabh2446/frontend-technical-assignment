@@ -135,3 +135,5 @@ src/
  ├── services/
  └── store/
 ```
+## LIVE URL 
+https://frontend-technical-assignment-sigma.vercel.app/
